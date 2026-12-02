@@ -1,6 +1,9 @@
 #include<iostream>
+#include<string.h>
 using namespace std;
 int main(){
-    cout<<"Enter your name: "<<endl;
+    char a;
+    cout<<"HELLOOOOOOO!!!"<<endl<<"Enter your name: "<<endl;
+    cin>>a;
     return 0;
 }
